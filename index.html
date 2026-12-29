@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cyrus Studio — 100% Local-First Browser Extensions &amp; Compliance Web Tools</title>
+  <meta name="description" content="Official index of Cyrus Studio's 100% local-first Manifest V3 browser extensions, offline PDF redaction, XRechnung/Factur-X e-invoicing, UK MTD 2027 tools, and Figma-to-PPTX exporter. Zero cloud uploads, zero telemetry, no subscriptions.">
+  <link rel="canonical" href="https://small-fixes-lab.github.io/local-first-tools/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cyrus Studio — 100% Local-First Browser Extensions &amp; Compliance Web Tools">
+  <meta property="og:description" content="Zero cloud uploads, zero telemetry, no subscriptions. Explore SafeHeader, CleanTable, ChatVault, CleanPrint, E-Rechnung Local, RedactBates Local, UK MTD 2027 Ready, and SlideDeck Local.">
+  <meta property="og:url" content="https://small-fixes-lab.github.io/local-first-tools/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --text: #1f2328;
+      --muted: #59636e;
+      --border: #d0d7de;
+      --accent: #0969da;
+      --accent-soft: #ddf4ff;
+      --badge-live-bg: #dafbe1;
+      --badge-live-fg: #116329;
+      --badge-pending-bg: #fff8c5;
+      --badge-pending-fg: #6f4c00;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --surface: #161b22;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --border: #30363d;
+        --accent: #58a6ff;
+        --accent-soft: #13233a;
+        --badge-live-bg: #12261e;
+        --badge-live-fg: #56d364;
+        --badge-pending-bg: #2b2111;
+        --badge-pending-fg: #e3b341;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      margin: 0 0 0.6rem;
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      line-height: 1.2;
+    }
+    .lead {
+      margin: 0;
+      color: var(--muted);
+      max-width: 72ch;
+      font-size: 1.05rem;
+    }
+    .top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      margin-top: 1.15rem;
+      font-size: 0.95rem;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    h2 {
+      margin: 2.25rem 0 1rem;
+      font-size: 1.4rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.15rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.2rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .card h3 {
+      margin: 0;
+      font-size: 1.15rem;
+    }
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+    }
+    .badge-live {
+      background: var(--badge-live-bg);
+      color: var(--badge-live-fg);
+    }
+    .badge-pending {
+      background: var(--badge-pending-bg);
+      color: var(--badge-pending-fg);
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem 0.85rem;
+      margin-top: 0.25rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .guides {
+      margin: 0.35rem 0 0;
+      padding-top: 0.65rem;
+      border-top: 1px dashed var(--border);
+      font-size: 0.87rem;
+      color: var(--muted);
+    }
+    .guides ul {
+      margin: 0.35rem 0 0;
+      padding-left: 1.15rem;
+      display: grid;
+      gap: 0.22rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Cyrus Studio — 100% Local-First Browser Extensions & Compliance Web Tools",
+    "url": "https://small-fixes-lab.github.io/local-first-tools/",
+    "numberOfItems": 8,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "SafeHeader",
+          "applicationCategory": "DeveloperApplication",
+          "operatingSystem": "Microsoft Edge, Chrome",
+          "url": "https://cyrus-local-tools.cyruschan1993.workers.dev/modheader-alternative/",
+          "sameAs": "https://microsoftedge.microsoft.com/addons/detail/nffdcnpipmbcbanaiembhpmogkdlikgg"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "CleanTable",
+          "applicationCategory": "ProductivityApplication",
+          "operatingSystem": "Chrome, Microsoft Edge",
+          "url": "https://cyrus-local-tools.cyruschan1993.workers.dev/tablecapture-alternative/",
+          "sameAs": [
+            "https://chromewebstore.google.com/detail/kacbkpnjkhbcceolmkpfchmilckcndfj",
+            "https://microsoftedge.microsoft.com/addons/detail/cdbhhifijgjfakpodplbnpdcghpchfjb"
+          ]
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "ChatVault",
+          "applicationCategory": "ProductivityApplication",
+          "operatingSystem": "Chrome, Microsoft Edge",
+          "url": "https://cyrus-local-tools.cyruschan1993.workers.dev/export-chatgpt-to-pdf-markdown/",
+          "sameAs": [
+            "https://chromewebstore.google.com/detail/epcodgioccjnlhjbhcchcikgdhojobdi",
+            "https://microsoftedge.microsoft.com/addons/detail/amgfpgekgclfognajbeffbhoafkgehdf"
+          ]
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "CleanPrint",
+          "applicationCategory": "ProductivityApplication",
+          "operatingSystem": "Microsoft Edge",
+          "url": "https://cyrus-local-tools.cyruschan1993.workers.dev/",
+          "sameAs": "https://microsoftedge.microsoft.com/addons/detail/henjnkepndmihbolglcaocopgbfbbhag"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "WebApplication",
+          "name": "E-Rechnung Local",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web Browser",
+          "url": "https://e-rechnung-local.cyruschan1993.workers.dev/"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "WebApplication",
+          "name": "RedactBates Local",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web Browser",
+          "url": "https://redactbates-local.cyruschan1993.workers.dev/"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "item": {
+          "@type": "WebApplication",
+          "name": "UK MTD 2027 Ready",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Web Browser",
+          "url": "https://uk-mtd-2027-ready.cyruschan1993.workers.dev/"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "item": {
+          "@type": "SoftwareApplication",
+          "name": "SlideDeck Local (Pending Figma Community Review)",
+          "applicationCategory": "DesignApplication",
+          "operatingSystem": "Figma",
+          "url": "https://cyrus-local-tools.cyruschan1993.workers.dev/demo/slidedeck-review/"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="eyebrow">Zero Cloud Uploads · Zero Telemetry · No Subscriptions</span>
+      <h1>Cyrus Studio — 100% Local-First Browser Extensions &amp; Compliance Tools</h1>
+      <p class="lead">
+        Privacy-first Manifest V3 extensions and client-side web tools that run completely inside your browser. Sensitive invoices, legal PDFs, HTTP headers, AI transcripts, and tax checks never leave your machine.
+      </p>
+      <nav class="top-nav" aria-label="Primary links">
+        <a href="https://cyrus-local-tools.cyruschan1993.workers.dev/">Cyrus Local Tools Hub</a>
+        <a href="https://e-rechnung-local.cyruschan1993.workers.dev/">E-Rechnung Local</a>
+        <a href="https://redactbates-local.cyruschan1993.workers.dev/">RedactBates Local</a>
+        <a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/">UK MTD 2027 Ready</a>
+        <a href="https://cyrus-local-tools.cyruschan1993.workers.dev/privacy/">Privacy Policy</a>
+        <a href="https://github.com/Small-Fixes-Lab/local-first-tools">GitHub Repository</a>
+      </nav>
+    </header>
+
+    <main>
+      <section aria-labelledby="extensions-heading">
+        <h2 id="extensions-heading">Manifest V3 Browser Extensions</h2>
+        <div class="grid">
+          <article class="card">
+            <div class="card-head">
+              <h3>SafeHeader</h3>
+              <span class="badge badge-live">Live on Edge</span>
+            </div>
+            <p>Zero-telemetry HTTP request and response header editor powered by Manifest V3 <code>declarativeNetRequest</code>. Built as a clean, ad-free ModHeader alternative with ModHeader JSON import.</p>
+            <div class="links">
+              <a href="https://microsoftedge.microsoft.com/addons/detail/nffdcnpipmbcbanaiembhpmogkdlikgg">Edge Add-ons</a>
+              <a href="https://cyrus-local-tools.cyruschan1993.workers.dev/modheader-alternative/">ModHeader Alternative Guide</a>
+              <a href="https://cyrusphere508.gumroad.com/l/safeheader-pro">Pro (£19 one-time)</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>CleanTable</h3>
+              <span class="badge badge-live">Live on Chrome &amp; Edge</span>
+            </div>
+            <p>Extract HTML web tables to CSV, Excel (<code>.xlsx</code>), Markdown, and JSON 100% locally. Includes UTF-8 BOM CSV output, currency symbol stripping, and multi-table merging.</p>
+            <div class="links">
+              <a href="https://chromewebstore.google.com/detail/kacbkpnjkhbcceolmkpfchmilckcndfj">Chrome Web Store</a>
+              <a href="https://microsoftedge.microsoft.com/addons/detail/cdbhhifijgjfakpodplbnpdcghpchfjb">Edge Add-ons</a>
+              <a href="https://cyrus-local-tools.cyruschan1993.workers.dev/tablecapture-alternative/">TableCapture Alternative Guide</a>
+              <a href="https://cyrusphere508.gumroad.com/l/cleantable-pro">Pro (£12 one-time)</a>
+            </div>
+            <div class="guides">
+              Multilingual table export guides:
+              <ul>
+                <li><a href="https://cyrus-local-tools.cyruschan1993.workers.dev/ja/csv-mojibake-excel/">JA: CSV文字化け対策（UTF-8 BOM・Excel対応）</a></li>
+                <li><a href="https://cyrus-local-tools.cyruschan1993.workers.dev/de/html-tabelle-excel-dsgvo/">DE: HTML-Tabelle DSGVO-konform in Excel exportieren</a></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>ChatVault</h3>
+              <span class="badge badge-live">Live on Chrome &amp; Edge</span>
+            </div>
+            <p>Export ChatGPT, Claude, and Gemini conversations locally to Markdown, watermark-free PDF, standalone HTML, and JSON—with an AI Replies Only filter.</p>
+            <div class="links">
+              <a href="https://chromewebstore.google.com/detail/epcodgioccjnlhjbhcchcikgdhojobdi">Chrome Web Store</a>
+              <a href="https://microsoftedge.microsoft.com/addons/detail/amgfpgekgclfognajbeffbhoafkgehdf">Edge Add-ons</a>
+              <a href="https://cyrus-local-tools.cyruschan1993.workers.dev/export-chatgpt-to-pdf-markdown/">Export ChatGPT Guide</a>
+              <a href="https://cyrusphere508.gumroad.com/l/chatvault-pro">Pro (£9.99 one-time)</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>CleanPrint</h3>
+              <span class="badge badge-live">Live on Edge</span>
+            </div>
+            <p>Distraction-free PDF printing and Web-to-Markdown clipper. Automatically strips ads and cookie banners locally, with Element Eraser, Ink-Saver mode, and Obsidian/Notion YAML export.</p>
+            <div class="links">
+              <a href="https://microsoftedge.microsoft.com/addons/detail/henjnkepndmihbolglcaocopgbfbbhag">Edge Add-ons</a>
+              <a href="https://cyrus-local-tools.cyruschan1993.workers.dev/">Cyrus Local Tools Hub</a>
+              <a href="https://cyrus-local-tools.cyruschan1993.workers.dev/privacy/">Privacy Policy</a>
+              <a href="https://cyrusphere508.gumroad.com/l/cleanprint-pro">Pro (£9.99 one-time)</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="webapps-heading">
+        <h2 id="webapps-heading">100% Client-Side Compliance &amp; Workflow Web Apps</h2>
+        <div class="grid">
+          <article class="card">
+            <div class="card-head">
+              <h3>E-Rechnung Local</h3>
+              <span class="badge badge-live">Live Web App</span>
+            </div>
+            <p>100% browser-local EN 16931 viewer and XRechnung 3.0 / Factur-X XML generator for Germany and France. Validates <code>BR-DE-2</code> &amp; <code>BT-49</code> and supports batch CSV to XRechnung <code>.zip</code> bundles.</p>
+            <div class="links">
+              <a href="https://e-rechnung-local.cyruschan1993.workers.dev/">Launch E-Rechnung Local</a>
+              <a href="https://cyrusphere508.gumroad.com/l/erechnung-local-pro">Pro (£19 Single / £59 Team)</a>
+              <a href="https://e-rechnung-local.cyruschan1993.workers.dev/privacy/">Privacy</a>
+            </div>
+            <div class="guides">
+              DE &amp; FR Compliance Guides:
+              <ul>
+                <li><a href="https://e-rechnung-local.cyruschan1993.workers.dev/e-rechnung-aus-excel/">E-Rechnung aus Excel erstellen</a></li>
+                <li><a href="https://e-rechnung-local.cyruschan1993.workers.dev/zugferd-viewer-lokal/">ZUGFeRD Viewer lokal</a></li>
+                <li><a href="https://e-rechnung-local.cyruschan1993.workers.dev/xrechnung-pflichtfelder-2027/">XRechnung Pflichtfelder 2027</a></li>
+                <li><a href="https://e-rechnung-local.cyruschan1993.workers.dev/zugferd-vs-xrechnung/">ZUGFeRD vs. XRechnung</a></li>
+                <li><a href="https://e-rechnung-local.cyruschan1993.workers.dev/factur-x-convertisseur-excel/">FR: Convertisseur Excel vers Factur-X</a></li>
+                <li><a href="https://e-rechnung-local.cyruschan1993.workers.dev/factur-x-obligations-2026-2027/">FR: Obligations Factur-X 2026–2027</a></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>RedactBates Local</h3>
+              <span class="badge badge-live">Live Web App</span>
+            </div>
+            <p>Offline PDF true-redaction (2.0x page flattening), local PII detection, PDF metadata scrubbing, and sequential Bates numbering in EN/DE/FR/JA with 1-click exhibit bundle <code>.zip</code> exports.</p>
+            <div class="links">
+              <a href="https://redactbates-local.cyruschan1993.workers.dev/">Launch RedactBates Local</a>
+              <a href="https://cyrusphere508.gumroad.com/l/redactbates-pro">Pro (£19 Single / £69 Team)</a>
+              <a href="https://redactbates-local.cyruschan1993.workers.dev/privacy/">Privacy</a>
+            </div>
+            <div class="guides">
+              EN, DE, FR &amp; JA Guides:
+              <ul>
+                <li><a href="https://redactbates-local.cyruschan1993.workers.dev/redact-pdf-offline/">Redact PDF Offline</a></li>
+                <li><a href="https://redactbates-local.cyruschan1993.workers.dev/bates-numbering-without-adobe/">Bates Numbering Without Adobe</a></li>
+                <li><a href="https://redactbates-local.cyruschan1993.workers.dev/remove-pdf-metadata-offline/">Remove PDF Metadata Offline</a></li>
+                <li><a href="https://redactbates-local.cyruschan1993.workers.dev/redact-ssn-pii-pdf-locally/">Redact SSN &amp; PII in PDF Locally</a></li>
+                <li><a href="https://redactbates-local.cyruschan1993.workers.dev/de/pdf-schwaerzen-lokal-dsgvo/">DE: PDF schwärzen lokal (DSGVO)</a></li>
+                <li><a href="https://redactbates-local.cyruschan1993.workers.dev/fr/caviarder-pdf-hors-ligne-rgpd/">FR: Caviarder un PDF hors ligne (RGPD)</a></li>
+                <li><a href="https://redactbates-local.cyruschan1993.workers.dev/ja/pdf-kuronuri-local/">JA: PDF黒塗り・墨消しをローカルで完結</a></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>UK MTD 2027 Ready</h3>
+              <span class="badge badge-live">Live Web App</span>
+            </div>
+            <p>Free HMRC Making Tax Digital for Income Tax (6 April 2027, £30,000 threshold) eligibility checker and <code>.ics</code> deadline calendar exporter, plus one-time SA103/SA105 Excel &amp; Google Sheets workbooks.</p>
+            <div class="links">
+              <a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/">Launch UK MTD 2027 Checker</a>
+              <a href="https://cyrusphere508.gumroad.com/l/uk-mtd-2027-pack">Spreadsheet Pack (£9.99–£24)</a>
+            </div>
+            <div class="guides">
+              UK MTD for Income Tax Guides:
+              <ul>
+                <li><a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/sole-traders/">Sole Traders</a> · <a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/landlords/">Landlords</a> · <a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/combined-income/">Combined Income</a> · <a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/joint-landlords/">Joint Landlords</a></li>
+                <li><a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/cis-subcontractors/">CIS Subcontractors</a> · <a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/bridging-software/">Bridging Software</a> · <a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/penalty-points/">Penalty Points</a> · <a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/final-declaration/">Final Declaration</a></li>
+                <li><a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/airbnb-landlords/">Airbnb Landlords</a> · <a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/overseas-property/">Overseas Property</a> · <a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/calendar-quarters/">Calendar Quarters</a> · <a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/mtd-signup-steps/">MTD Sign-up Steps</a></li>
+                <li><a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/driving-instructors/">Driving Instructors</a> · <a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/tradespeople/">Tradespeople</a> · <a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/cash-basis/">Cash Basis</a> · <a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/exemptions/">Exemptions</a> · <a href="https://uk-mtd-2027-ready.cyruschan1993.workers.dev/gross-vs-net/">Gross vs Net</a></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>SlideDeck Local</h3>
+              <span class="badge badge-pending">Pending Figma Community Review</span>
+            </div>
+            <p>Figma plugin that exports presentation frames directly to editable <code>.pptx</code> PowerPoint files locally inside Figma—preserving text boxes, native shapes, Retina vector fallbacks, and speaker notes.</p>
+            <div class="links">
+              <a href="https://cyrus-local-tools.cyruschan1993.workers.dev/demo/slidedeck-review/">Reviewer Demo</a>
+              <a href="https://cyrusphere508.gumroad.com/l/slidedeck-local-pro">Pro (£24 one-time)</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Cyrus Studio · 100% Local-First Browser Extensions &amp; Compliance Tools</span>
+      <span><a href="https://small-fixes-lab.github.io/local-first-tools/sitemap.xml">Sitemap</a> · <a href="https://github.com/Small-Fixes-Lab/local-first-tools">Source Repo</a></span>
+    </footer>
+  </div>
+</body>
+</html>
