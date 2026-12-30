@@ -39,6 +39,10 @@ Inspect incoming EN 16931 / CrossIndustryInvoice XML files and generate complian
   - [ZUGFeRD vs. XRechnung](https://e-rechnung-local.cyruschan1993.workers.dev/zugferd-vs-xrechnung/)
   - [Convertisseur Excel vers Factur-X](https://e-rechnung-local.cyruschan1993.workers.dev/factur-x-convertisseur-excel/)
   - [Obligations Factur-X 2026–2027](https://e-rechnung-local.cyruschan1993.workers.dev/factur-x-obligations-2026-2027/)
+  - [XRechnung Fehler beheben (BR-DE-2, BT-49, BR-CO-25)](https://e-rechnung-local.cyruschan1993.workers.dev/xrechnung-fehler-beheben/)
+  - [E-Rechnung Pflicht 2027 & Ausnahmen (§ 19 UStG)](https://e-rechnung-local.cyruschan1993.workers.dev/e-rechnung-pflicht-2027-ausnahmen/)
+  - [FR: Factur-X PDF/A-3 sans abonnement](https://e-rechnung-local.cyruschan1993.workers.dev/factur-x-pdf-a3-sans-abonnement/)
+  - [48s Product Demo Video (MP4)](https://e-rechnung-local.cyruschan1993.workers.dev/demo/e-rechnung-local-demo.mp4)
   - [Privacy Policy](https://e-rechnung-local.cyruschan1993.workers.dev/privacy/)
 
 ### 2. RedactBates Local — Offline PDF Redaction & Bates Stamping
@@ -53,6 +57,10 @@ True-redact sensitive PDFs (2.0x rasterized flattening so hidden text cannot be 
   - [DE: PDF schwärzen lokal & DSGVO-konform](https://redactbates-local.cyruschan1993.workers.dev/de/pdf-schwaerzen-lokal-dsgvo/)
   - [FR: Caviarder un PDF hors ligne (RGPD)](https://redactbates-local.cyruschan1993.workers.dev/fr/caviarder-pdf-hors-ligne-rgpd/)
   - [JA: PDF黒塗り・墨消しをローカルで完結](https://redactbates-local.cyruschan1993.workers.dev/ja/pdf-kuronuri-local/)
+  - [UK GDPR / DSAR PDF Redaction Offline](https://redactbates-local.cyruschan1993.workers.dev/dsar-pdf-redaction-uk-offline/)
+  - [DE: Art. 15 DSGVO Auskunft — PDF schwärzen](https://redactbates-local.cyruschan1993.workers.dev/de/dsgvo-auskunft-pdf-schwaerzen/)
+  - [JA: 黒塗りPDFの情報漏洩対策](https://redactbates-local.cyruschan1993.workers.dev/ja/pdf-kuronuri-johou-rouei-taisaku/)
+  - [56s Product Demo Video (MP4)](https://redactbates-local.cyruschan1993.workers.dev/demo/redactbates-local-demo.mp4)
   - [Privacy Policy](https://redactbates-local.cyruschan1993.workers.dev/privacy/)
 
 ### 3. UK MTD 2027 Ready — Free Eligibility Checker & Bookkeeping Pack
