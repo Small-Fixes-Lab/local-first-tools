@@ -49,6 +49,7 @@ Inspect incoming EN 16931 / CrossIndustryInvoice XML files and generate complian
   - [DE: DATEV E-Rechnung XML lokal prüfen](https://e-rechnung-local.cyruschan1993.workers.dev/datev-e-rechnung-xml-pruefen/)
   - [DE: Leitweg-ID & BT-10 XRechnung Pflicht](https://e-rechnung-local.cyruschan1993.workers.dev/leitweg-id-xrechnung-pflicht/)
   - [FR: Factur-X PDP 2026–2027 TPE/PME](https://e-rechnung-local.cyruschan1993.workers.dev/factur-x-pdp-2026-tpe-pme/)
+  - [DE: E-Rechnung Software ohne Abo (2027)](https://e-rechnung-local.cyruschan1993.workers.dev/e-rechnung-software-ohne-abo/)
   - [48s Product Demo Video (MP4)](https://e-rechnung-local.cyruschan1993.workers.dev/demo/e-rechnung-local-demo.mp4)
   - [Privacy Policy](https://e-rechnung-local.cyruschan1993.workers.dev/privacy/)
 
@@ -69,6 +70,7 @@ True-redact sensitive PDFs (2.0x rasterized flattening so hidden text cannot be 
   - [JA: 黒塗りPDFの情報漏洩対策](https://redactbates-local.cyruschan1993.workers.dev/ja/pdf-kuronuri-johou-rouei-taisaku/)
   - [UK Employment Tribunal Bundle & Bates](https://redactbates-local.cyruschan1993.workers.dev/uk-employment-tribunal-bundle-bates/)
   - [DE: Kanzlei-Akten schwärzen & Bates (BRAO)](https://redactbates-local.cyruschan1993.workers.dev/de/akten-schwaerzen-bates-nummerierung-kanzlei/)
+  - [EN: Adobe Acrobat Pro Alternative (Redaction & Bates)](https://redactbates-local.cyruschan1993.workers.dev/adobe-acrobat-pro-alternative-redaction/)
   - [56s Product Demo Video (MP4)](https://redactbates-local.cyruschan1993.workers.dev/demo/redactbates-local-demo.mp4)
   - [Privacy Policy](https://redactbates-local.cyruschan1993.workers.dev/privacy/)
 
