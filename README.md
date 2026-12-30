@@ -24,6 +24,7 @@ Cyrus Studio builds lightweight, client-side **Manifest V3 browser extensions** 
 - **JA Guide:** [CSV文字化け対策（UTF-8 BOM・Excel対応）](https://cyrus-local-tools.cyruschan1993.workers.dev/ja/csv-mojibake-excel/)
 - **DE Guide:** [HTML-Tabelle DSGVO-konform in Excel exportieren](https://cyrus-local-tools.cyruschan1993.workers.dev/de/html-tabelle-excel-dsgvo/)
 - **DE SafeHeader Guide:** [Sichere ModHeader-Alternative (lokal, MV3)](https://cyrus-local-tools.cyruschan1993.workers.dev/de/modheader-alternative-lokal/)
+- **JA SafeHeader Guide:** [ModHeader削除後の安全な代替（ローカル・MV3）](https://cyrus-local-tools.cyruschan1993.workers.dev/ja/modheader-alternative/)
 - **JA ChatVault Guide:** [ChatGPT・Claudeの会話をPDF・Markdownに保存](https://cyrus-local-tools.cyruschan1993.workers.dev/ja/chatgpt-pdf-hozon/)
 - **SafeHeader 48s Demo (MP4):** [https://cyrus-local-tools.cyruschan1993.workers.dev/demo/safeheader-demo.mp4](https://cyrus-local-tools.cyruschan1993.workers.dev/demo/safeheader-demo.mp4)
 
