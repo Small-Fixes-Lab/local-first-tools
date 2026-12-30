@@ -75,12 +75,15 @@ True-redact sensitive PDFs (2.0x rasterized flattening so hidden text cannot be 
 Free browser-based HMRC Making Tax Digital for Income Tax (6 April 2027, £30,000 qualifying income threshold) timeline checker, `.ics` quarterly deadline calendar export, and plain-English guides for UK sole traders and landlords—paired with an optional one-time Excel/Google Sheets bookkeeping pack.
 - **Web App:** [https://uk-mtd-2027-ready.cyruschan1993.workers.dev/](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/)
 - **Spreadsheet Pack (£9.99–£24 one-time):** [https://cyrusphere508.gumroad.com/l/uk-mtd-2027-pack](https://cyrusphere508.gumroad.com/l/uk-mtd-2027-pack)
+- **Interactive Tools:** [Eligibility Checker & `.ics` Export](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/) · [Penalty Points & £200 Fine Simulator](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/penalty-points/)
 - **Key UK MTD Guides:**
   - [Sole Traders](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/sole-traders/) · [Landlords](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/landlords/) · [Combined Income](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/combined-income/) · [Joint Landlords](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/joint-landlords/)
   - [CIS Subcontractors](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/cis-subcontractors/) · [Bridging Software](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/bridging-software/) · [Penalty Points](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/penalty-points/) · [Final Declaration](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/final-declaration/)
   - [Airbnb Landlords](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/airbnb-landlords/) · [Overseas Property](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/overseas-property/) · [Calendar Quarters](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/calendar-quarters/) · [MTD Sign-up Steps](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/mtd-signup-steps/)
   - [Driving Instructors](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/driving-instructors/) · [Tradespeople](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/tradespeople/) · [Cash Basis](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/cash-basis/) · [Exemptions](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/exemptions/) · [Gross vs Net](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/gross-vs-net/)
   - [Cumulative Quarterly Updates](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/mtd-cumulative-quarterly-updates/) · [Spreadsheet & Bridging Software Guide](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/mtd-spreadsheet-bridging-guide/)
+- **Browser Extension Guides (Cyrus Studio Hub):**
+  - [PrintFriendly Local Alternative (CleanPrint)](https://cyrus-local-tools.cyruschan1993.workers.dev/printfriendly-alternative-local/) · [Copy HTML Table to Excel & CSV Locally (CleanTable)](https://cyrus-local-tools.cyruschan1993.workers.dev/copy-html-table-to-excel-csv/)
 
 ---
 
