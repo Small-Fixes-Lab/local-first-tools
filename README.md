@@ -23,6 +23,9 @@ Cyrus Studio builds lightweight, client-side **Manifest V3 browser extensions** 
 - **EN Guides:** [ModHeader Alternative](https://cyrus-local-tools.cyruschan1993.workers.dev/modheader-alternative/) · [TableCapture Alternative](https://cyrus-local-tools.cyruschan1993.workers.dev/tablecapture-alternative/) · [Export ChatGPT to PDF & Markdown](https://cyrus-local-tools.cyruschan1993.workers.dev/export-chatgpt-to-pdf-markdown/)
 - **JA Guide:** [CSV文字化け対策（UTF-8 BOM・Excel対応）](https://cyrus-local-tools.cyruschan1993.workers.dev/ja/csv-mojibake-excel/)
 - **DE Guide:** [HTML-Tabelle DSGVO-konform in Excel exportieren](https://cyrus-local-tools.cyruschan1993.workers.dev/de/html-tabelle-excel-dsgvo/)
+- **DE SafeHeader Guide:** [Sichere ModHeader-Alternative (lokal, MV3)](https://cyrus-local-tools.cyruschan1993.workers.dev/de/modheader-alternative-lokal/)
+- **JA ChatVault Guide:** [ChatGPT・Claudeの会話をPDF・Markdownに保存](https://cyrus-local-tools.cyruschan1993.workers.dev/ja/chatgpt-pdf-hozon/)
+- **SafeHeader 48s Demo (MP4):** [https://cyrus-local-tools.cyruschan1993.workers.dev/demo/safeheader-demo.mp4](https://cyrus-local-tools.cyruschan1993.workers.dev/demo/safeheader-demo.mp4)
 
 ---
 
@@ -72,6 +75,7 @@ Free browser-based HMRC Making Tax Digital for Income Tax (6 April 2027, £30,00
   - [CIS Subcontractors](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/cis-subcontractors/) · [Bridging Software](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/bridging-software/) · [Penalty Points](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/penalty-points/) · [Final Declaration](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/final-declaration/)
   - [Airbnb Landlords](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/airbnb-landlords/) · [Overseas Property](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/overseas-property/) · [Calendar Quarters](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/calendar-quarters/) · [MTD Sign-up Steps](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/mtd-signup-steps/)
   - [Driving Instructors](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/driving-instructors/) · [Tradespeople](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/tradespeople/) · [Cash Basis](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/cash-basis/) · [Exemptions](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/exemptions/) · [Gross vs Net](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/gross-vs-net/)
+  - [Cumulative Quarterly Updates](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/mtd-cumulative-quarterly-updates/) · [Spreadsheet & Bridging Software Guide](https://uk-mtd-2027-ready.cyruschan1993.workers.dev/mtd-spreadsheet-bridging-guide/)
 
 ---
 
@@ -81,4 +85,5 @@ Free browser-based HMRC Making Tax Digital for Income Tax (6 April 2027, £30,00
 Converts Figma presentation frames directly into editable `.pptx` PowerPoint decks inside Figma with editable text boxes, native shapes, 2×/3× Retina fallback, and speaker notes—no external servers and no monthly subscription.
 - **Status:** Pending Figma Community review
 - **Reviewer Demo:** [https://cyrus-local-tools.cyruschan1993.workers.dev/demo/slidedeck-review/](https://cyrus-local-tools.cyruschan1993.workers.dev/demo/slidedeck-review/)
+- **Guides:** [Figma to Editable PPTX](https://cyrus-local-tools.cyruschan1993.workers.dev/figma-to-editable-pptx/) · [Figma Slides to PowerPoint](https://cyrus-local-tools.cyruschan1993.workers.dev/figma-slides-to-powerpoint/)
 - **Pro License (£24 one-time lifetime):** [https://cyrusphere508.gumroad.com/l/slidedeck-local-pro](https://cyrusphere508.gumroad.com/l/slidedeck-local-pro)
