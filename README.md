@@ -45,6 +45,9 @@ Inspect incoming EN 16931 / CrossIndustryInvoice XML files and generate complian
   - [XRechnung Fehler beheben (BR-DE-2, BT-49, BR-CO-25)](https://e-rechnung-local.cyruschan1993.workers.dev/xrechnung-fehler-beheben/)
   - [E-Rechnung Pflicht 2027 & Ausnahmen (§ 19 UStG)](https://e-rechnung-local.cyruschan1993.workers.dev/e-rechnung-pflicht-2027-ausnahmen/)
   - [FR: Factur-X PDF/A-3 sans abonnement](https://e-rechnung-local.cyruschan1993.workers.dev/factur-x-pdf-a3-sans-abonnement/)
+  - [DE: DATEV E-Rechnung XML lokal prüfen](https://e-rechnung-local.cyruschan1993.workers.dev/datev-e-rechnung-xml-pruefen/)
+  - [DE: Leitweg-ID & BT-10 XRechnung Pflicht](https://e-rechnung-local.cyruschan1993.workers.dev/leitweg-id-xrechnung-pflicht/)
+  - [FR: Factur-X PDP 2026–2027 TPE/PME](https://e-rechnung-local.cyruschan1993.workers.dev/factur-x-pdp-2026-tpe-pme/)
   - [48s Product Demo Video (MP4)](https://e-rechnung-local.cyruschan1993.workers.dev/demo/e-rechnung-local-demo.mp4)
   - [Privacy Policy](https://e-rechnung-local.cyruschan1993.workers.dev/privacy/)
 
@@ -63,6 +66,8 @@ True-redact sensitive PDFs (2.0x rasterized flattening so hidden text cannot be 
   - [UK GDPR / DSAR PDF Redaction Offline](https://redactbates-local.cyruschan1993.workers.dev/dsar-pdf-redaction-uk-offline/)
   - [DE: Art. 15 DSGVO Auskunft — PDF schwärzen](https://redactbates-local.cyruschan1993.workers.dev/de/dsgvo-auskunft-pdf-schwaerzen/)
   - [JA: 黒塗りPDFの情報漏洩対策](https://redactbates-local.cyruschan1993.workers.dev/ja/pdf-kuronuri-johou-rouei-taisaku/)
+  - [UK Employment Tribunal Bundle & Bates](https://redactbates-local.cyruschan1993.workers.dev/uk-employment-tribunal-bundle-bates/)
+  - [DE: Kanzlei-Akten schwärzen & Bates (BRAO)](https://redactbates-local.cyruschan1993.workers.dev/de/akten-schwaerzen-bates-nummerierung-kanzlei/)
   - [56s Product Demo Video (MP4)](https://redactbates-local.cyruschan1993.workers.dev/demo/redactbates-local-demo.mp4)
   - [Privacy Policy](https://redactbates-local.cyruschan1993.workers.dev/privacy/)
 
