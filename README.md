@@ -96,5 +96,5 @@ Free browser-based HMRC Making Tax Digital for Income Tax (6 April 2027, £30,00
 Converts Figma presentation frames directly into editable `.pptx` PowerPoint decks inside Figma with editable text boxes, native shapes, 2×/3× Retina fallback, and speaker notes—no external servers and no monthly subscription.
 - **Status:** Pending Figma Community review
 - **Reviewer Demo:** [https://cyrus-local-tools.cyruschan1993.workers.dev/demo/slidedeck-review/](https://cyrus-local-tools.cyruschan1993.workers.dev/demo/slidedeck-review/)
-- **Guides:** [Figma to Editable PPTX](https://cyrus-local-tools.cyruschan1993.workers.dev/figma-to-editable-pptx/) · [Figma Slides to PowerPoint](https://cyrus-local-tools.cyruschan1993.workers.dev/figma-slides-to-powerpoint/)
+- **Guides:** [Figma to Editable PPTX](https://cyrus-local-tools.cyruschan1993.workers.dev/figma-to-editable-pptx/) · [Figma Slides to PowerPoint](https://cyrus-local-tools.cyruschan1993.workers.dev/figma-slides-to-powerpoint/) · [FR: Exporter Figma vers PowerPoint modifiable](https://cyrus-local-tools.cyruschan1993.workers.dev/fr/exporter-figma-vers-powerpoint-editable/)
 - **Pro License (£24 one-time lifetime):** [https://cyrusphere508.gumroad.com/l/slidedeck-local-pro](https://cyrusphere508.gumroad.com/l/slidedeck-local-pro)
