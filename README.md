@@ -98,3 +98,16 @@ Converts Figma presentation frames directly into editable `.pptx` PowerPoint dec
 - **Reviewer Demo:** [https://cyrus-local-tools.cyruschan1993.workers.dev/demo/slidedeck-review/](https://cyrus-local-tools.cyruschan1993.workers.dev/demo/slidedeck-review/)
 - **Guides:** [Figma to Editable PPTX](https://cyrus-local-tools.cyruschan1993.workers.dev/figma-to-editable-pptx/) · [Figma Slides to PowerPoint](https://cyrus-local-tools.cyruschan1993.workers.dev/figma-slides-to-powerpoint/) · [FR: Exporter Figma vers PowerPoint modifiable](https://cyrus-local-tools.cyruschan1993.workers.dev/fr/exporter-figma-vers-powerpoint-editable/)
 - **Pro License (£24 one-time lifetime):** [https://cyrusphere508.gumroad.com/l/slidedeck-local-pro](https://cyrusphere508.gumroad.com/l/slidedeck-local-pro)
+
+---
+
+### 4. PDF/UA Local — Offline PDF/UA-2 & EAA Pre-Flight Accessibility Inspector
+Run 14 machine checks aligned with PDF/UA-1, PDF/UA-2, Matterhorn Protocol, and `EN 301 549 V4.1.1` directly in your browser on macOS, Windows, and Linux—no Windows VM and zero cloud uploads. Includes a visual `StructTreeRoot` tag-tree viewer, 1-click sample problem PDF, local metadata quick-fix (`/Lang`, `/Title`, `DisplayDocTitle`, XMP `pdfuaid:part`), and HTML/JSON/CSV report exports in `EN / DE / FR`.
+- **Web App:** [https://pdf-ua-local.cyruschan1993.workers.dev/?sample=1](https://pdf-ua-local.cyruschan1993.workers.dev/?sample=1)
+- **Pro License (£49 Single / £149 5-Seat Team):** [https://cyrusphere508.gumroad.com/l/pdf-ua-local-pro](https://cyrusphere508.gumroad.com/l/pdf-ua-local-pro)
+- **Guides (EN / DE / FR):**
+  - [PAC 2026 Alternative for macOS & Linux](https://pdf-ua-local.cyruschan1993.workers.dev/pac-2026-mac-linux-alternative/)
+  - [EU Accessibility Act (EAA) & EN 301 549 V4.1.1 PDF Checker](https://pdf-ua-local.cyruschan1993.workers.dev/eu-accessibility-act-pdf-checker/)
+  - [DE: Barrierefreies PDF nach BFSG & EAA lokal prüfen](https://pdf-ua-local.cyruschan1993.workers.dev/de/barrierefreies-pdf-pruefen-bfsg-offline/)
+  - [FR: Vérifier l'accessibilité PDF/UA & RGAA hors ligne](https://pdf-ua-local.cyruschan1993.workers.dev/fr/verifier-accessibilite-pdf-ua-rgaa-hors-ligne/)
+  - [Privacy Policy](https://pdf-ua-local.cyruschan1993.workers.dev/privacy/)
